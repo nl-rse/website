@@ -5,7 +5,7 @@ title: "NL-RSE Community Newsletter November 2026"
 date: 2026-11-30
 ---
 
-Welcome to the November 2026 NL-RSE Community Newsletter! With Sinterklaas visiting the Netherlands, we thought it would be a good moment to revisit Peter Kalverla's 2025 poem <a href="https://blog.esciencecenter.nl/posts/2025-12-05---a-special-gift-december-5th/" style="color: #650045; font-weight: bold; font-style: italic;">Ode to the research software engineer</a>, which imagines the kind of gifts Sinterklaas might bring to a room full of RSEs.   
+Welcome to the November 2026 NL-RSE Community Newsletter! With Sinterklaas visiting the Netherlands, we thought it would be a good moment to revisit Peter Kalverla's 2025 poem <a href="https://blog.esciencecenter.nl/posts/2025-12-05---a-special-gift-december-5th/" style="color: #650045; font-weight: bold; font-style: italic;">Ode to the research software engineer</a>, which imagines the kind of gifts Sinterklaas might bring to a room full of RSEs:   
 
 _A branching scheme, a tidy diff, a history clear and clean_   
 _A present many researchers admit they've never seen._   
@@ -16,7 +16,7 @@ So, while we wait to see what Sinterklaas has in store for us this year, grab a 
 
 **Advent of Code 2026 - join the NL leaderboard!**   
 **1-12 December @ online**   
-As we approach December, it's time for another edition of Advent of Code! Created by Eric Wastl, Advent of Code is a series of daily programming challenges released during the first 12 days of December. The Netherlands Coding CAFE network has set up a collective leaderboard so you can take part and compete with fellow coders across the country. Interested in joining? Sign up <a href="https://researchsoftwaretraining.nl/%f0%9f%8e%84advent-of-code-2026%f0%9f%92%bb/" style="color: #650045; font-weight: bold; font-style: italic;">here</a> to get access to the leaderboard code and discussion forum. Good luck and have fun!
+As we approach December, it's time for another edition of <a href="https://adventofcode.com" style="color: #650045; font-weight: bold; font-style: italic;">Advent of Code</a>. Created by Eric Wastl, Advent of Code is a series of daily programming challenges released during the first 12 days of December. The Netherlands Coding CAFE network has set up a collective leaderboard so you can take part and compete with fellow coders across the country. Interested in joining? Sign up <a href="https://researchsoftwaretraining.nl/%f0%9f%8e%84advent-of-code-2026%f0%9f%92%bb/" style="color: #650045; font-weight: bold; font-style: italic;">here</a> to get access to the leaderboard code and discussion forum. Good luck and have fun!
 
 **Online matchmaking and info session on Carpentries workshops & Training hubs**   
 **9 December @ online**   
