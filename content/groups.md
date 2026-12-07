@@ -92,7 +92,7 @@ groups:
     group_size: 20+
     group_focus: 80+%
     url:
-    contact: coding-guild@tno.nl
+    contact: mailto:coding-guild@tno.nl
 
 
 #  - title: ...
